@@ -1,0 +1,22 @@
+runtime: custom
+env: flex
+
+manual_scaling:
+  instances: 1
+
+resources:
+  cpu: 1
+  memory_gb: 1
+  disk_size_gb: 10
+
+network:
+  session_affinity: true
+
+env_variables:
+  PROTO: "vless"
+  USER_ID: "changeme-put-your-uuid-here"
+  WS_PATH: "/ws"
+  NETWORK: "ws"
+  SPEED_LIMIT: "0"
+  HOST: "changeme-will-be-set-automatically-by-deploy_appengine.sh"
+  WEBHOOK_PORT: "8081"
